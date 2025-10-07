@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_a939384ba4e9962e17eb41fafc7ace42 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_a939384ba4e9962e17eb41fafc7ace42" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_a939384ba4e9962e17eb41fafc7ace42 = L.map(
+                "map_a939384ba4e9962e17eb41fafc7ace42",
+                {
+                    center: [-15.78, -47.93],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 4,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_d259f91601f55e9ecf725f802bc6ea67 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_a939384ba4e9962e17eb41fafc7ace42);
+        
+    
+            var marker_cluster_52462bf90c9d29c13bd025dc3579537a = L.markerClusterGroup(
+                {}
+            );
+            map_a939384ba4e9962e17eb41fafc7ace42.addLayer(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var marker_d787535c902d5e48c9a0b28f1cd1f8fa = L.marker(
+                [-20.385, -43.503],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_6e55d280df6321e471d5ec74e99a5b0f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_d787535c902d5e48c9a0b28f1cd1f8fa.setIcon(icon_6e55d280df6321e471d5ec74e99a5b0f);
+        
+    
+        var popup_ed5d76f1d53d982b499fb2c39a31426d = L.popup({"maxWidth": 300});
+
+        
+            var html_0e45eeb57915edd7cacfda10cf165fd0 = $(`<div id="html_0e45eeb57915edd7cacfda10cf165fd0" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal de Ouro Preto (UFOP)</b><br/>Ouro Preto/MG<br/><i>Universidade – Política e Plano</i></div>`)[0];
+            popup_ed5d76f1d53d982b499fb2c39a31426d.setContent(html_0e45eeb57915edd7cacfda10cf165fd0);
+        
+
+        marker_d787535c902d5e48c9a0b28f1cd1f8fa.bindPopup(popup_ed5d76f1d53d982b499fb2c39a31426d)
+        ;
+
+        
+    
+    
+            var marker_e24c64e0ce1f972dd43c76804b929eb4 = L.marker(
+                [-2.443, -54.708],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_8b741442283796ea705b61b654010bdc = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e24c64e0ce1f972dd43c76804b929eb4.setIcon(icon_8b741442283796ea705b61b654010bdc);
+        
+    
+        var popup_9047cc17d03e18a74ecf37ab7873a003 = L.popup({"maxWidth": 300});
+
+        
+            var html_1082e9c4357a3037f85fce3807b25464 = $(`<div id="html_1082e9c4357a3037f85fce3807b25464" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal do Oeste do Pará (UFOPA)</b><br/>Santarém/PA<br/><i>Universidade – Política e Plano</i></div>`)[0];
+            popup_9047cc17d03e18a74ecf37ab7873a003.setContent(html_1082e9c4357a3037f85fce3807b25464);
+        
+
+        marker_e24c64e0ce1f972dd43c76804b929eb4.bindPopup(popup_9047cc17d03e18a74ecf37ab7873a003)
+        ;
+
+        
+    
+    
+            var marker_b23f2235beb6c9ff8d93d8b1192ef70d = L.marker(
+                [-5.794, -35.211],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_f4b05adc050148fc157dfe41ed296be8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_b23f2235beb6c9ff8d93d8b1192ef70d.setIcon(icon_f4b05adc050148fc157dfe41ed296be8);
+        
+    
+        var popup_6338f547037adce7a640c29ddcd2a17a = L.popup({"maxWidth": 300});
+
+        
+            var html_23acbcc0401a3ea15a444c999c4b0e40 = $(`<div id="html_23acbcc0401a3ea15a444c999c4b0e40" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal do Rio Grande do Norte (UFRN)</b><br/>Natal/RN<br/><i>Universidade – Política e Plano</i></div>`)[0];
+            popup_6338f547037adce7a640c29ddcd2a17a.setContent(html_23acbcc0401a3ea15a444c999c4b0e40);
+        
+
+        marker_b23f2235beb6c9ff8d93d8b1192ef70d.bindPopup(popup_6338f547037adce7a640c29ddcd2a17a)
+        ;
+
+        
+    
+    
+            var marker_021ead8050bc806856ba2cdea5907c45 = L.marker(
+                [-7.228, -39.312],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_e6e3c019e40590130107437de2a6eea9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_021ead8050bc806856ba2cdea5907c45.setIcon(icon_e6e3c019e40590130107437de2a6eea9);
+        
+    
+        var popup_bc657225ef1745b56d2c4b98f9a7454d = L.popup({"maxWidth": 300});
+
+        
+            var html_739e6e5f88df1cce4ccd456a75ceae93 = $(`<div id="html_739e6e5f88df1cce4ccd456a75ceae93" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal do Cariri (UFCA)</b><br/>Juazeiro do Norte/CE<br/><i>Universidade – Política e Plano</i></div>`)[0];
+            popup_bc657225ef1745b56d2c4b98f9a7454d.setContent(html_739e6e5f88df1cce4ccd456a75ceae93);
+        
+
+        marker_021ead8050bc806856ba2cdea5907c45.bindPopup(popup_bc657225ef1745b56d2c4b98f9a7454d)
+        ;
+
+        
+    
+    
+            var marker_2cf4c0379e68aa81c73ed324abaa3091 = L.marker(
+                [-12.67, -39.101],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_f5152d8c21017207085b383178e734aa = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_2cf4c0379e68aa81c73ed324abaa3091.setIcon(icon_f5152d8c21017207085b383178e734aa);
+        
+    
+        var popup_561fe6793eaf8a6e7fd85970250c56ea = L.popup({"maxWidth": 300});
+
+        
+            var html_282d50c0b352a529667464764b83e802 = $(`<div id="html_282d50c0b352a529667464764b83e802" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal do Recôncavo da Bahia (UFRB)</b><br/>Cruz das Almas/BA<br/><i>Universidade – Política e Plano</i></div>`)[0];
+            popup_561fe6793eaf8a6e7fd85970250c56ea.setContent(html_282d50c0b352a529667464764b83e802);
+        
+
+        marker_2cf4c0379e68aa81c73ed324abaa3091.bindPopup(popup_561fe6793eaf8a6e7fd85970250c56ea)
+        ;
+
+        
+    
+    
+            var marker_ff5000b55d8faac57354dd3bcd630970 = L.marker(
+                [-12.977, -38.501],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_f884ff9ec238b707c5e91bca86956252 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_ff5000b55d8faac57354dd3bcd630970.setIcon(icon_f884ff9ec238b707c5e91bca86956252);
+        
+    
+        var popup_2839b7127c412f857791ce86ad3ec43b = L.popup({"maxWidth": 300});
+
+        
+            var html_d144b10594e28f73044e0b9351f36213 = $(`<div id="html_d144b10594e28f73044e0b9351f36213" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal da Bahia (UFBA)</b><br/>Salvador/BA<br/><i>Universidade – Apenas Plano</i></div>`)[0];
+            popup_2839b7127c412f857791ce86ad3ec43b.setContent(html_d144b10594e28f73044e0b9351f36213);
+        
+
+        marker_ff5000b55d8faac57354dd3bcd630970.bindPopup(popup_2839b7127c412f857791ce86ad3ec43b)
+        ;
+
+        
+    
+    
+            var marker_62f4075d0629dc3c0ee071ae0e791f59 = L.marker(
+                [-25.428, -49.273],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_93961bc5f64744853efa8ca34583cc37 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_62f4075d0629dc3c0ee071ae0e791f59.setIcon(icon_93961bc5f64744853efa8ca34583cc37);
+        
+    
+        var popup_f01112093fa1254500620de44e2dccb7 = L.popup({"maxWidth": 300});
+
+        
+            var html_1fdf2373d958dff3567df4c0174ca10d = $(`<div id="html_1fdf2373d958dff3567df4c0174ca10d" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal do Paraná (UFPR)</b><br/>Curitiba/PR<br/><i>Universidade – Apenas Plano</i></div>`)[0];
+            popup_f01112093fa1254500620de44e2dccb7.setContent(html_1fdf2373d958dff3567df4c0174ca10d);
+        
+
+        marker_62f4075d0629dc3c0ee071ae0e791f59.bindPopup(popup_f01112093fa1254500620de44e2dccb7)
+        ;
+
+        
+    
+    
+            var marker_ac61169e53842492e5989e3c9bea5b81 = L.marker(
+                [-29.686, -53.814],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_ae62d92eb94a45f5166e99e567debd72 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_ac61169e53842492e5989e3c9bea5b81.setIcon(icon_ae62d92eb94a45f5166e99e567debd72);
+        
+    
+        var popup_4efc0ce711e6ed80e81413877fad187a = L.popup({"maxWidth": 300});
+
+        
+            var html_ef82e8ca287303279f3c524c0e649c5b = $(`<div id="html_ef82e8ca287303279f3c524c0e649c5b" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal de Santa Maria (UFSM)</b><br/>Santa Maria/RS<br/><i>Universidade – Apenas Política</i></div>`)[0];
+            popup_4efc0ce711e6ed80e81413877fad187a.setContent(html_ef82e8ca287303279f3c524c0e649c5b);
+        
+
+        marker_ac61169e53842492e5989e3c9bea5b81.bindPopup(popup_4efc0ce711e6ed80e81413877fad187a)
+        ;
+
+        
+    
+    
+            var marker_9b1c649b26d7b63ee42e63a02d1faafe = L.marker(
+                [-27.1, -52.615],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_a19d7f361ff6599ba7ceb976f6521131 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_9b1c649b26d7b63ee42e63a02d1faafe.setIcon(icon_a19d7f361ff6599ba7ceb976f6521131);
+        
+    
+        var popup_ebdf3cdbc5250237753a46a4306e1fbf = L.popup({"maxWidth": 300});
+
+        
+            var html_1fad5e1584000527cb285c22141241f7 = $(`<div id="html_1fad5e1584000527cb285c22141241f7" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal da Fronteira Sul (UFFS)</b><br/>Chapecó/SC<br/><i>Universidade – Apenas Política</i></div>`)[0];
+            popup_ebdf3cdbc5250237753a46a4306e1fbf.setContent(html_1fad5e1584000527cb285c22141241f7);
+        
+
+        marker_9b1c649b26d7b63ee42e63a02d1faafe.bindPopup(popup_ebdf3cdbc5250237753a46a4306e1fbf)
+        ;
+
+        
+    
+    
+            var marker_841198f2a76ce703f9d08077b15f4332 = L.marker(
+                [-21.245, -45.0],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_97bc948b41f1e889b50d8b3bcea98cdc = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_841198f2a76ce703f9d08077b15f4332.setIcon(icon_97bc948b41f1e889b50d8b3bcea98cdc);
+        
+    
+        var popup_ff955c5dea9e6b903aee79098230ba14 = L.popup({"maxWidth": 300});
+
+        
+            var html_103bfa367869f84a2a4057f8f49c0dec = $(`<div id="html_103bfa367869f84a2a4057f8f49c0dec" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal de Lavras (UFLA)</b><br/>Lavras/MG<br/><i>Universidade – Apenas Política</i></div>`)[0];
+            popup_ff955c5dea9e6b903aee79098230ba14.setContent(html_103bfa367869f84a2a4057f8f49c0dec);
+        
+
+        marker_841198f2a76ce703f9d08077b15f4332.bindPopup(popup_ff955c5dea9e6b903aee79098230ba14)
+        ;
+
+        
+    
+    
+            var marker_f124606061ca1e794bc5e445eeff5f59 = L.marker(
+                [-21.429, -45.948],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_ae4820bf08c3cf69cde2d18fc013436c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_f124606061ca1e794bc5e445eeff5f59.setIcon(icon_ae4820bf08c3cf69cde2d18fc013436c);
+        
+    
+        var popup_79c0342bf780f30bda5f07c41d054f57 = L.popup({"maxWidth": 300});
+
+        
+            var html_c3bc8d412de4d8369387c75c385a7eae = $(`<div id="html_c3bc8d412de4d8369387c75c385a7eae" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal de Alfenas (UNIFAL)</b><br/>Alfenas/MG<br/><i>Universidade – Apenas Política</i></div>`)[0];
+            popup_79c0342bf780f30bda5f07c41d054f57.setContent(html_c3bc8d412de4d8369387c75c385a7eae);
+        
+
+        marker_f124606061ca1e794bc5e445eeff5f59.bindPopup(popup_79c0342bf780f30bda5f07c41d054f57)
+        ;
+
+        
+    
+    
+            var marker_edd57d5f32c55880b3cfc991ab98be30 = L.marker(
+                [-18.914, -48.275],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_1a9990a4b89b34f71b6ff12012c4141b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_edd57d5f32c55880b3cfc991ab98be30.setIcon(icon_1a9990a4b89b34f71b6ff12012c4141b);
+        
+    
+        var popup_39fa13d5441d9da59f3eadf64a41c0df = L.popup({"maxWidth": 300});
+
+        
+            var html_5b4b02a7bf9e85df36b5a0a2d2d77aeb = $(`<div id="html_5b4b02a7bf9e85df36b5a0a2d2d77aeb" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal de Uberlândia (UFU)</b><br/>Uberlândia/MG<br/><i>Universidade – Apenas Política</i></div>`)[0];
+            popup_39fa13d5441d9da59f3eadf64a41c0df.setContent(html_5b4b02a7bf9e85df36b5a0a2d2d77aeb);
+        
+
+        marker_edd57d5f32c55880b3cfc991ab98be30.bindPopup(popup_39fa13d5441d9da59f3eadf64a41c0df)
+        ;
+
+        
+    
+    
+            var marker_f2e9252e7c0a6975fce7a7ab62689ad1 = L.marker(
+                [-18.241, -43.603],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_1548509852f87625619edb6fb2b05407 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_f2e9252e7c0a6975fce7a7ab62689ad1.setIcon(icon_1548509852f87625619edb6fb2b05407);
+        
+    
+        var popup_1cfb2bcc3de89950b307259e275367f0 = L.popup({"maxWidth": 300});
+
+        
+            var html_e636f6b89844f1278db5f2d407e5a275 = $(`<div id="html_e636f6b89844f1278db5f2d407e5a275" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM)</b><br/>Diamantina/MG<br/><i>Universidade – Apenas Política</i></div>`)[0];
+            popup_1cfb2bcc3de89950b307259e275367f0.setContent(html_e636f6b89844f1278db5f2d407e5a275);
+        
+
+        marker_f2e9252e7c0a6975fce7a7ab62689ad1.bindPopup(popup_1cfb2bcc3de89950b307259e275367f0)
+        ;
+
+        
+    
+    
+            var marker_ebcdd0500d82d25d6f730e522fba34af = L.marker(
+                [-9.649, -35.708],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_992a51b020ef0173972122c12e90d527 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_ebcdd0500d82d25d6f730e522fba34af.setIcon(icon_992a51b020ef0173972122c12e90d527);
+        
+    
+        var popup_19d82714bf77fbc0904e078f9809d966 = L.popup({"maxWidth": 300});
+
+        
+            var html_8b549ccf6ad98c6a2d94997b8e5b3600 = $(`<div id="html_8b549ccf6ad98c6a2d94997b8e5b3600" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal de Alagoas (UFAL)</b><br/>Maceió/AL<br/><i>Universidade – Apenas Política</i></div>`)[0];
+            popup_19d82714bf77fbc0904e078f9809d966.setContent(html_8b549ccf6ad98c6a2d94997b8e5b3600);
+        
+
+        marker_ebcdd0500d82d25d6f730e522fba34af.bindPopup(popup_19d82714bf77fbc0904e078f9809d966)
+        ;
+
+        
+    
+    
+            var marker_535f9023c2bf0e79331c7f53e08f87fb = L.marker(
+                [-8.89, -36.493],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_364affab38d98919774c06b1166f1201 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_535f9023c2bf0e79331c7f53e08f87fb.setIcon(icon_364affab38d98919774c06b1166f1201);
+        
+    
+        var popup_47679f0eb0f108f6b2200787fd5246c5 = L.popup({"maxWidth": 300});
+
+        
+            var html_af87daa390f2c46c1d751dfbb1adb98f = $(`<div id="html_af87daa390f2c46c1d751dfbb1adb98f" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal do Agreste de Pernambuco (UFAPE)</b><br/>Garanhuns/PE<br/><i>Universidade – Apenas Política</i></div>`)[0];
+            popup_47679f0eb0f108f6b2200787fd5246c5.setContent(html_af87daa390f2c46c1d751dfbb1adb98f);
+        
+
+        marker_535f9023c2bf0e79331c7f53e08f87fb.bindPopup(popup_47679f0eb0f108f6b2200787fd5246c5)
+        ;
+
+        
+    
+    
+            var marker_df031b70265f66104638605d788dc22d = L.marker(
+                [-16.47, -54.635],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_a58833d093bb837c91387b820bb9d21a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_df031b70265f66104638605d788dc22d.setIcon(icon_a58833d093bb837c91387b820bb9d21a);
+        
+    
+        var popup_2236c400c0637633107b7dcf4057d6bb = L.popup({"maxWidth": 300});
+
+        
+            var html_0bf91d4002d33c302bdc54a7cdddba02 = $(`<div id="html_0bf91d4002d33c302bdc54a7cdddba02" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal de Rondonópolis (UFR)</b><br/>Rondonópolis/MT<br/><i>Universidade – Apenas Política</i></div>`)[0];
+            popup_2236c400c0637633107b7dcf4057d6bb.setContent(html_0bf91d4002d33c302bdc54a7cdddba02);
+        
+
+        marker_df031b70265f66104638605d788dc22d.bindPopup(popup_2236c400c0637633107b7dcf4057d6bb)
+        ;
+
+        
+    
+    
+            var marker_fa20f3f0288cb3730017a71715cb1c65 = L.marker(
+                [-18.165, -47.944],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_aff34f4701e9e2279a03252f8d8ac6f6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_fa20f3f0288cb3730017a71715cb1c65.setIcon(icon_aff34f4701e9e2279a03252f8d8ac6f6);
+        
+    
+        var popup_102ed5160e2adc795bb46a5ffa00383a = L.popup({"maxWidth": 300});
+
+        
+            var html_cd6df0bdb5eba6d3ad488be63f261b4d = $(`<div id="html_cd6df0bdb5eba6d3ad488be63f261b4d" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal de Catalão (UFCAT)</b><br/>Catalão/GO<br/><i>Universidade – Apenas Política</i></div>`)[0];
+            popup_102ed5160e2adc795bb46a5ffa00383a.setContent(html_cd6df0bdb5eba6d3ad488be63f261b4d);
+        
+
+        marker_fa20f3f0288cb3730017a71715cb1c65.bindPopup(popup_102ed5160e2adc795bb46a5ffa00383a)
+        ;
+
+        
+    
+    
+            var marker_dfee6a5b7a6751b83a06cf5db4d58219 = L.marker(
+                [-25.546, -54.588],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_87cd14f17d36ff84571c0bfc2f46ecdf = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_dfee6a5b7a6751b83a06cf5db4d58219.setIcon(icon_87cd14f17d36ff84571c0bfc2f46ecdf);
+        
+    
+        var popup_5297374c0a8a79d42f2a2d18392b22c3 = L.popup({"maxWidth": 300});
+
+        
+            var html_c7f52b57e93b86159e005197ba5b4a22 = $(`<div id="html_c7f52b57e93b86159e005197ba5b4a22" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal da Integração Latino-Americana (UNILA)</b><br/>Foz do Iguaçu/PR<br/><i>Universidade – Apenas Política</i></div>`)[0];
+            popup_5297374c0a8a79d42f2a2d18392b22c3.setContent(html_c7f52b57e93b86159e005197ba5b4a22);
+        
+
+        marker_dfee6a5b7a6751b83a06cf5db4d58219.bindPopup(popup_5297374c0a8a79d42f2a2d18392b22c3)
+        ;
+
+        
+    
+    
+            var marker_33f7cf54abe606152a1c54e2ca5b653d = L.marker(
+                [-8.761, -63.903],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_e0eb53199d4774a6e77d13817847214e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_33f7cf54abe606152a1c54e2ca5b653d.setIcon(icon_e0eb53199d4774a6e77d13817847214e);
+        
+    
+        var popup_6c5cd222071da5d75f9f73a9293a2465 = L.popup({"maxWidth": 300});
+
+        
+            var html_6ddcdac286956b113def2391dae6a99f = $(`<div id="html_6ddcdac286956b113def2391dae6a99f" style="width: 100.0%; height: 100.0%;"><b>Universidade Federal de Rondônia (UNIR)</b><br/>Porto Velho/RO<br/><i>Universidade – Apenas Política</i></div>`)[0];
+            popup_6c5cd222071da5d75f9f73a9293a2465.setContent(html_6ddcdac286956b113def2391dae6a99f);
+        
+
+        marker_33f7cf54abe606152a1c54e2ca5b653d.bindPopup(popup_6c5cd222071da5d75f9f73a9293a2465)
+        ;
+
+        
+    
+    
+            var marker_680e9ff00f9d77ae3c4b2c8e4818b507 = L.marker(
+                [-22.906, -43.172],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_1c69ef83ecee721dab8c88d5d4fa7fe4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_680e9ff00f9d77ae3c4b2c8e4818b507.setIcon(icon_1c69ef83ecee721dab8c88d5d4fa7fe4);
+        
+    
+        var popup_0a118422a87afb8b9eaa83f4bf5facff = L.popup({"maxWidth": 300});
+
+        
+            var html_1d9b0a7e55f0688464b0f3e5094f16e0 = $(`<div id="html_1d9b0a7e55f0688464b0f3e5094f16e0" style="width: 100.0%; height: 100.0%;"><b>Instituto Federal do Rio de Janeiro (IFRJ)</b><br/>Rio de Janeiro/RJ<br/><i>Instituto – Política e Plano</i></div>`)[0];
+            popup_0a118422a87afb8b9eaa83f4bf5facff.setContent(html_1d9b0a7e55f0688464b0f3e5094f16e0);
+        
+
+        marker_680e9ff00f9d77ae3c4b2c8e4818b507.bindPopup(popup_0a118422a87afb8b9eaa83f4bf5facff)
+        ;
+
+        
+    
+    
+            var marker_edee84ec415599de52daf0a3914126c0 = L.marker(
+                [-12.977, -38.501],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_a4381fd7afb1b543b0733e98a725cb34 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_edee84ec415599de52daf0a3914126c0.setIcon(icon_a4381fd7afb1b543b0733e98a725cb34);
+        
+    
+        var popup_2c876f55fe565e1d2f890822ef871386 = L.popup({"maxWidth": 300});
+
+        
+            var html_34d89f10fef174a9e8b23f959d300266 = $(`<div id="html_34d89f10fef174a9e8b23f959d300266" style="width: 100.0%; height: 100.0%;"><b>Instituto Federal da Bahia (IFBA)</b><br/>Salvador/BA<br/><i>Instituto – Política e Plano</i></div>`)[0];
+            popup_2c876f55fe565e1d2f890822ef871386.setContent(html_34d89f10fef174a9e8b23f959d300266);
+        
+
+        marker_edee84ec415599de52daf0a3914126c0.bindPopup(popup_2c876f55fe565e1d2f890822ef871386)
+        ;
+
+        
+    
+    
+            var marker_05d23fadc1bcfe06938551b1b60b2c1d = L.marker(
+                [-20.319, -40.338],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_d877dd4df74d2eea35b78131ac99a1aa = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_05d23fadc1bcfe06938551b1b60b2c1d.setIcon(icon_d877dd4df74d2eea35b78131ac99a1aa);
+        
+    
+        var popup_5c08fda6fd496e0971ae822750607f81 = L.popup({"maxWidth": 300});
+
+        
+            var html_d14c83b7811612155e750ac8bbde2e74 = $(`<div id="html_d14c83b7811612155e750ac8bbde2e74" style="width: 100.0%; height: 100.0%;"><b>Instituto Federal do Espírito Santo (IFES)</b><br/>Vitória/ES<br/><i>Instituto – Apenas Política</i></div>`)[0];
+            popup_5c08fda6fd496e0971ae822750607f81.setContent(html_d14c83b7811612155e750ac8bbde2e74);
+        
+
+        marker_05d23fadc1bcfe06938551b1b60b2c1d.bindPopup(popup_5c08fda6fd496e0971ae822750607f81)
+        ;
+
+        
+    
+    
+            var marker_021d7894093c944ee55b28c3d51f2c97 = L.marker(
+                [-16.686, -49.264],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_b35665593e513891f3c6da7618c74c4b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_021d7894093c944ee55b28c3d51f2c97.setIcon(icon_b35665593e513891f3c6da7618c74c4b);
+        
+    
+        var popup_625a3979007748f824a10515003ca290 = L.popup({"maxWidth": 300});
+
+        
+            var html_f08d3c71277702aa873617603ca22050 = $(`<div id="html_f08d3c71277702aa873617603ca22050" style="width: 100.0%; height: 100.0%;"><b>Instituto Federal Goiano (IF Goiano)</b><br/>Goiânia/GO<br/><i>Instituto – Apenas Política</i></div>`)[0];
+            popup_625a3979007748f824a10515003ca290.setContent(html_f08d3c71277702aa873617603ca22050);
+        
+
+        marker_021d7894093c944ee55b28c3d51f2c97.bindPopup(popup_625a3979007748f824a10515003ca290)
+        ;
+
+        
+    
+    
+            var marker_e9801f3655200824049fb0d039a0b5c6 = L.marker(
+                [-31.771, -52.342],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_f6988c1792324a2646f6fa3f0f84541e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_e9801f3655200824049fb0d039a0b5c6.setIcon(icon_f6988c1792324a2646f6fa3f0f84541e);
+        
+    
+        var popup_ceb22ddc16407aa945fe1d553720a6c2 = L.popup({"maxWidth": 300});
+
+        
+            var html_f470f10b0e7149a3db273b7be9237038 = $(`<div id="html_f470f10b0e7149a3db273b7be9237038" style="width: 100.0%; height: 100.0%;"><b>Instituto Federal Sul-rio-grandense (IFSul)</b><br/>Pelotas/RS<br/><i>Instituto – Apenas Política</i></div>`)[0];
+            popup_ceb22ddc16407aa945fe1d553720a6c2.setContent(html_f470f10b0e7149a3db273b7be9237038);
+        
+
+        marker_e9801f3655200824049fb0d039a0b5c6.bindPopup(popup_ceb22ddc16407aa945fe1d553720a6c2)
+        ;
+
+        
+    
+    
+            var marker_586dc5c8ad55e17f9bc3ad6aecdba270 = L.marker(
+                [-29.166, -51.517],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_1e67bec1462b9df2784852993563cd3a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_586dc5c8ad55e17f9bc3ad6aecdba270.setIcon(icon_1e67bec1462b9df2784852993563cd3a);
+        
+    
+        var popup_f674432b320e98766f0bac7706361d48 = L.popup({"maxWidth": 300});
+
+        
+            var html_96105d46cd4d941fb43afa78cde4f1fc = $(`<div id="html_96105d46cd4d941fb43afa78cde4f1fc" style="width: 100.0%; height: 100.0%;"><b>Instituto Federal do Rio Grande do Sul (IFRS)</b><br/>Bento Gonçalves/RS<br/><i>Instituto – Apenas Política</i></div>`)[0];
+            popup_f674432b320e98766f0bac7706361d48.setContent(html_96105d46cd4d941fb43afa78cde4f1fc);
+        
+
+        marker_586dc5c8ad55e17f9bc3ad6aecdba270.bindPopup(popup_f674432b320e98766f0bac7706361d48)
+        ;
+
+        
+    
+    
+            var marker_d1dc37609e13a905564f8ec254ce09cd = L.marker(
+                [-21.762, -41.318],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_4af69e89f481d243f099d98f232106b7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_d1dc37609e13a905564f8ec254ce09cd.setIcon(icon_4af69e89f481d243f099d98f232106b7);
+        
+    
+        var popup_33571ccebbb9cf370bfb9d7b07c4f1d4 = L.popup({"maxWidth": 300});
+
+        
+            var html_ee08b1d919f4368e377871cac3eaa971 = $(`<div id="html_ee08b1d919f4368e377871cac3eaa971" style="width: 100.0%; height: 100.0%;"><b>Instituto Federal Fluminense (IFF)</b><br/>Campos dos Goytacazes/RJ<br/><i>Instituto – Apenas Política</i></div>`)[0];
+            popup_33571ccebbb9cf370bfb9d7b07c4f1d4.setContent(html_ee08b1d919f4368e377871cac3eaa971);
+        
+
+        marker_d1dc37609e13a905564f8ec254ce09cd.bindPopup(popup_33571ccebbb9cf370bfb9d7b07c4f1d4)
+        ;
+
+        
+    
+    
+            var marker_2704000c54f1427ab9bc40bbabfc23b5 = L.marker(
+                [-19.916, -43.934],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_bd63875edf74e83b97bd2c6d31163468 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_2704000c54f1427ab9bc40bbabfc23b5.setIcon(icon_bd63875edf74e83b97bd2c6d31163468);
+        
+    
+        var popup_b91acec0cf89f1b8fde3544b34041159 = L.popup({"maxWidth": 300});
+
+        
+            var html_7c0d9d5fa20aa0733ed025fc7e22e392 = $(`<div id="html_7c0d9d5fa20aa0733ed025fc7e22e392" style="width: 100.0%; height: 100.0%;"><b>Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG)</b><br/>Belo Horizonte/MG<br/><i>Instituto – Apenas Política</i></div>`)[0];
+            popup_b91acec0cf89f1b8fde3544b34041159.setContent(html_7c0d9d5fa20aa0733ed025fc7e22e392);
+        
+
+        marker_2704000c54f1427ab9bc40bbabfc23b5.bindPopup(popup_b91acec0cf89f1b8fde3544b34041159)
+        ;
+
+        
+    
+    
+            var marker_8996c111af1ab62c2a01332cd303aa8c = L.marker(
+                [-29.686, -53.814],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_0808459fd70871b66083e105a1958873 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_8996c111af1ab62c2a01332cd303aa8c.setIcon(icon_0808459fd70871b66083e105a1958873);
+        
+    
+        var popup_60e3421f85e6f59019dd5bad3d566f21 = L.popup({"maxWidth": 300});
+
+        
+            var html_6647eb305fd5cafad8e3b4efdecce8f7 = $(`<div id="html_6647eb305fd5cafad8e3b4efdecce8f7" style="width: 100.0%; height: 100.0%;"><b>Instituto Federal Farroupilha (IFFar)</b><br/>Santa Maria/RS<br/><i>Instituto – Apenas Política</i></div>`)[0];
+            popup_60e3421f85e6f59019dd5bad3d566f21.setContent(html_6647eb305fd5cafad8e3b4efdecce8f7);
+        
+
+        marker_8996c111af1ab62c2a01332cd303aa8c.bindPopup(popup_60e3421f85e6f59019dd5bad3d566f21)
+        ;
+
+        
+    
+    
+            var marker_befffea684465257819fb183a998b951 = L.marker(
+                [-8.761, -63.903],
+                {}
+            ).addTo(marker_cluster_52462bf90c9d29c13bd025dc3579537a);
+        
+    
+            var icon_fc653a46c65a6590c864cfaf4e17b45d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_befffea684465257819fb183a998b951.setIcon(icon_fc653a46c65a6590c864cfaf4e17b45d);
+        
+    
+        var popup_ac6725a64c891dd490bc529e2362e105 = L.popup({"maxWidth": 300});
+
+        
+            var html_6019903f19cc53e69f7c8d4bab267ed9 = $(`<div id="html_6019903f19cc53e69f7c8d4bab267ed9" style="width: 100.0%; height: 100.0%;"><b>Instituto Federal de Rondônia (IFRO)</b><br/>Porto Velho/RO<br/><i>Instituto – Apenas Política</i></div>`)[0];
+            popup_ac6725a64c891dd490bc529e2362e105.setContent(html_6019903f19cc53e69f7c8d4bab267ed9);
+        
+
+        marker_befffea684465257819fb183a998b951.bindPopup(popup_ac6725a64c891dd490bc529e2362e105)
+        ;
+
+        
+    
+</script>
+</html>
